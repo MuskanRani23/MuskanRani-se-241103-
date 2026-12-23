@@ -28,4 +28,4 @@ jobs:
         with:
           context: .
           push: ${{ github.event_name == 'push' }}
-          tags: YOUR_DOCKERHUB_USERNAME/myapp:latest
+          tags: muskanrani23/myapp:latest
