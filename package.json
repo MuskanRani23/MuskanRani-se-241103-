@@ -1,0 +1,20 @@
+{
+  "name": "muskanrani-se-241103-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuskanRani23/MuskanRani-se-241103-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MuskanRani23/MuskanRani-se-241103-/issues"
+  },
+  "homepage": "https://github.com/MuskanRani23/MuskanRani-se-241103-#readme"
+}
